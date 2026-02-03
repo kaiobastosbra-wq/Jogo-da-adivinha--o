@@ -1,0 +1,72 @@
+/*Css Reset*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --primary: #5f51ca;
+    --bg: #9e9ad8;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column ;
+}
+.container {
+    background: white;
+    padding-top: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.input-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Lado a lado */
+    gap: 10px;
+    align-items: center;
+}
+
+input[type="number"] {
+    height: 50px;
+    font-size: 1.5rem;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    box-sizing: border-box; /* Garante que o padding não quebre o tamanho */
+    text-align: center;
+}
+
+button {
+    height: 50px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    filter: brightness(1.1);
+}
+
+.message-area {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
